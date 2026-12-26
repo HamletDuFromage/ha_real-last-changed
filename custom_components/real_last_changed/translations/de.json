@@ -1,0 +1,61 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Real-Last-Changed-Sensor hinzufügen",
+        "menu_options": {
+          "single": "Einzelne Entität",
+          "pattern": "Mustersuche"
+        }
+      },
+      "single": {
+        "title": "Einzelnen Sensor hinzufügen",
+        "description": "Verfolgt, wann sich der Zustand einer Entität tatsächlich ändert.",
+        "sections": {
+          "advanced_options": {
+            "name": "Erweitert",
+            "data": {
+              "from_state": "Von Zustand (optional)",
+              "to_state": "Zu Zustand (optional)"
+            }
+          }
+        },
+        "data": {
+          "source_entity": "Zu verfolgende Entität",
+          "name": "Name (optional)"
+        }
+      },
+      "pattern": {
+        "title": "Mustersuche",
+        "description": "Legt Sensoren für alle Entitäten an, die einem Muster entsprechen.",
+        "sections": {
+          "advanced_options": {
+            "name": "Erweitert",
+            "data": {
+              "from_state": "Von Zustand (optional)",
+              "to_state": "Zu Zustand (optional)"
+            }
+          }
+        },
+        "data": {
+          "pattern": "Muster (wird mit der Entitäts-ID verglichen)",
+          "regex": "Regulären Ausdruck verwenden"
+        }
+      },
+      "confirm": {
+        "title": "Auswahl bestätigen",
+        "description": "{count} neue Entitäten gefunden:\n\n{entities}\n\nKlicke auf „Senden“, um die Sensoren anzulegen."
+      }
+    },
+    "abort": {
+      "already_configured": "Bereits konfiguriert.",
+      "cannot_track_self": "Ein Real-Last-Changed-Sensor kann nicht selbst verfolgt werden.",
+      "added_to_device": "{count} Sensor(en) zum bestehenden Geräteeintrag hinzugefügt.",
+      "bulk_created": "{created} neue(n) Eintrag/Einträge angelegt. {added} zu bestehenden Geräten hinzugefügt."
+    },
+    "error": {
+      "no_pattern": "Gib ein Muster ein.",
+      "no_matches": "Keine neuen Treffer gefunden."
+    }
+  }
+}
