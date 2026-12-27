@@ -1,0 +1,61 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Adicionar sensor Real Last Changed",
+        "menu_options": {
+          "single": "Uma entidade",
+          "pattern": "Correspondência por padrão"
+        }
+      },
+      "single": {
+        "title": "Adicionar um sensor",
+        "description": "Regista quando uma entidade muda realmente de estado.",
+        "sections": {
+          "advanced_options": {
+            "name": "Avançado",
+            "data": {
+              "from_state": "Do estado (opcional)",
+              "to_state": "Para o estado (opcional)"
+            }
+          }
+        },
+        "data": {
+          "source_entity": "Entidade a seguir",
+          "name": "Nome (opcional)"
+        }
+      },
+      "pattern": {
+        "title": "Correspondência por padrão",
+        "description": "Cria sensores para todas as entidades que correspondem a um padrão.",
+        "sections": {
+          "advanced_options": {
+            "name": "Avançado",
+            "data": {
+              "from_state": "Do estado (opcional)",
+              "to_state": "Para o estado (opcional)"
+            }
+          }
+        },
+        "data": {
+          "pattern": "Padrão (corresponde ao ID da entidade)",
+          "regex": "Usar regex"
+        }
+      },
+      "confirm": {
+        "title": "Confirmar a seleção",
+        "description": "Foram encontradas {count} entidades novas para seguir:\n\n{entities}\n\nCarrega em Submeter para criar os sensores."
+      }
+    },
+    "abort": {
+      "already_configured": "Já está configurado.",
+      "cannot_track_self": "Não é possível seguir um sensor Real Last Changed.",
+      "added_to_device": "Foram adicionados {count} sensor(es) à entrada de dispositivo existente.",
+      "bulk_created": "Foram criadas {created} entradas novas. Foram adicionados {added} aos dispositivos existentes."
+    },
+    "error": {
+      "no_pattern": "Introduz um padrão.",
+      "no_matches": "Não foram encontradas novas correspondências."
+    }
+  }
+}
